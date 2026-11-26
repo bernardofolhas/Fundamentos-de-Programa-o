@@ -36,3 +36,9 @@ int main() {
 
     return 0;
 }
+
+
+/* Isto podia ter sido feito com os operadores de += em cada recebimento
+ * 
+ *
+ */

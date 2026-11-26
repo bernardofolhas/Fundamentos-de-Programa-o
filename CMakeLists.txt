@@ -1,23 +1,39 @@
 cmake_minimum_required(VERSION 4.3)
-project(Fundamentos_de_Programação)
+project(Fundamentos_de_Programacao)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(Fundamentos_de_Programação
-        "Aula 4/main.cpp"
-        exercicios/cmake-build-debug/exercicio1.cpp
-        exercicios/exercicio1/main.cpp
-        exercicios/exercicio2/main.cpp
-        exercicios/exercicio3/main.cpp
-        exercicios/exercicio4/main.cpp
-        exercicios/exercicio5/main.cpp
-        exercicios/exercicio6/main.cpp
-        exercicios/exercicio7/main.cpp
-        exercicios/exercicio8/main.cpp
-        exercicios/main.cpp
-        exercicios3/exercicio1/main.cpp
-        exercicios3/exercicio2/main.cpp
-        exercicios3/exercicio3/main.cpp
-        exercicios3/exercicio4/main.cpp
-        exercicios3/exercicio5/main.cpp
-        exercicios3/exercicio6/main.cpp)
+
+# ---------- exercicios ----------
+add_executable(ex1_1 exercicios/exercicio1/main.cpp)
+add_executable(ex2_1 exercicio4/exercicio2/main.cpp)
+add_executable(ex1_2 exercicios/exercicio2/main.cpp)
+add_executable(ex1_3 exercicios/exercicio3/main.cpp)
+add_executable(ex1_4 exercicios/exercicio4/main.cpp)
+add_executable(ex1_5 exercicios/exercicio5/main.cpp)
+add_executable(ex1_6 exercicios/exercicio6/main.cpp)
+add_executable(ex1_7 exercicios/exercicio7/main.cpp)
+add_executable(ex1_8 exercicios/exercicio8/main.cpp)
+
+
+# ---------- exercicios3 ----------
+add_executable(ex3_1 exercicios3/exercicio1/main.cpp)
+add_executable(ex3_2 exercicios3/exercicio2/main.cpp)
+add_executable(ex3_3 exercicios3/exercicio3/main.cpp)
+add_executable(ex3_4 exercicios3/exercicio4/main.cpp)
+add_executable(ex3_5 exercicios3/exercicio5/main.cpp)
+add_executable(ex3_6 exercicios3/exercicio6/main.cpp)
+
+# ---------- exercicio4 ----------
+add_executable(ex4_1 exercicio4/exercicio1/main.cpp)
+add_executable(ex4_2 exercicio4/exercicio2/main.cpp)
+add_executable(ex4_3 exercicio4/exercicio3/main.cpp)
+add_executable(ex4_4 exercicio4/exercicio4/main.cpp)
+add_executable(ex4_5 exercicio4/exercicio5/main.cpp)
+add_executable(ex4_6 exercicio4/exercicio6/main.cpp)
+
+# ---------- exercicio 5 ----------
+add_executable(ex5_1 exercicios5/exercicio1/main.cpp)
+add_executable(ex5_2 exercicios5/exercicio2/main.cpp)
+add_executable(ex5_3 exercicios5/exercicio3/main.cpp)
+add_executable(ex5_4 exercicios5/exercicio4/main.cpp)
