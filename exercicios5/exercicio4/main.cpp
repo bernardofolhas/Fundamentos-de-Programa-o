@@ -8,22 +8,26 @@ int main()
 {
     int numero=0, maior, menor;
 
+    cout << "Indique um numero: " << endl;
+    cin >> numero;
 
     maior = numero;
     menor = numero;
 
-    for (int n = 0; n<= 11; n++)
+    for (int n = 0; n<9; n++)
     {
+
         cout << "Indique um numero: " << endl;
         cin >> numero;
         if (numero > maior)
         {
+            maior = numero;
             cout << "E maior" << endl;
-        }else
+        }else if (numero < menor)
         {
+            menor = numero;
             cout << "E menor" << endl;
         }
-
     }
 
 
