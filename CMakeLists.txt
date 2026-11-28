@@ -5,7 +5,8 @@ set(CMAKE_CXX_STANDARD 14)
 
 
 # ---------- exercicios ----------
-add_executable(ex1_1 exercicios/exercicio1/main.cpp)
+add_executable(ex1_1 exercicios/exercicio1/main.cpp
+        exercicios6/exercicio2/main.cpp)
 add_executable(ex2_1 exercicio4/exercicio2/main.cpp)
 add_executable(ex1_2 exercicios/exercicio2/main.cpp)
 add_executable(ex1_3 exercicios/exercicio3/main.cpp)
@@ -41,3 +42,4 @@ add_executable(ex5_5 exercicios5/exercicio5/main.cpp)
 
 # ---------- exercicio 5 ----------
 add_executable(ex6_1 exercicios6/exercicio1/main.cpp)
+add_executable(ex6_2 exercicios6/exercicio2/main.cpp)
