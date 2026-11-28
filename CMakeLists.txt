@@ -38,3 +38,6 @@ add_executable(ex5_2 exercicios5/exercicio2/main.cpp)
 add_executable(ex5_3 exercicios5/exercicio3/main.cpp)
 add_executable(ex5_4 exercicios5/exercicio4/main.cpp)
 add_executable(ex5_5 exercicios5/exercicio5/main.cpp)
+
+# ---------- exercicio 5 ----------
+add_executable(ex6_1 exercicios6/exercicio1/main.cpp)
